@@ -99,23 +99,12 @@ I enjoy exploring how AI can be integrated into software, working across fronten
 <div align="center">
 
 <a href="https://github.com/YashaangCodes">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YashaangCodes&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/YashaangCodes">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashaangCodes&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</a>
-
-<br />
-
-<a href="https://github.com/YashaangCodes">
   <img width="70%" src="https://streak-stats.demolab.com?user=YashaangCodes&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak" />
 </a>
 
 <br />
 
-<a href="https://github.com/YashaangCodes">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YashaangCodes&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-</a>
+<img width="100%" src="https://raw.githubusercontent.com/YashaangCodes/YashaangCodes/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" />
 
 </div>
 
