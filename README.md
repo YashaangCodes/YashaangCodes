@@ -1,95 +1,138 @@
-# Hey, I'm Yashaang Adhikari 👋
 
-### AI/ML Student | Aspiring AI/ML & Software Developer
+<div align="center">
 
-I'm a B.Tech student specializing in Artificial Intelligence and Machine Learning, interested in building practical software solutions and exploring how AI can solve real-world problems.
+# YASHAANG ADHIKARI
 
-I enjoy working across the development stack, experimenting with AI-powered applications, and turning ideas into functional products.
+### AI/ML × SOFTWARE DEVELOPMENT
 
-- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning
-- 💻 Interested in AI/ML, software development and full-stack engineering
-- 🚀 Building practical applications and exploring new technologies
-- 🌱 Continuously learning, experimenting and improving my development skills
+Building practical applications. Exploring intelligent systems. Turning ideas into software.
+
+[![GitHub](https://img.shields.io/badge/GitHub-YashaangCodes-181717?style=flat-square&logo=github)](https://github.com/YashaangCodes)
+[![Profile Views](https://komarev.com/ghpvc/?username=YashaangCodes&style=flat-square&color=2563eb)](https://github.com/YashaangCodes)
+
+</div>
 
 ---
 
-## 🛠️ Technologies & Tools
+## 👋 About Me
+
+I'm a B.Tech student specializing in Artificial Intelligence and Machine Learning, with a growing interest in software engineering and full-stack development.
+
+I enjoy building practical applications, experimenting with AI-powered technologies, and exploring how software can solve real-world problems.
+
+- 🎓 B.Tech in Artificial Intelligence & Machine Learning
+- 💡 Interested in AI/ML, software development and full-stack engineering
+- 🚀 Building projects that combine creativity and practical problem-solving
+- 🌱 Constantly learning, experimenting and improving
+
+---
+
+## ⚙️ Tech Stack
 
 **Languages**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-\
+**Frontend**
 
-
-**Frontend Development**
-
-
-
-\
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 **Backend & AI**
 
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-\
+**Tools**
 
-
-**Development Tools**
-
-
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. OmniQuest
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An AI-powered learning application focused on making learning more interactive through gamification and intelligent document processing.
+### 🧠 OmniQuest
 
-**Tech:** Next.js · FastAPI · Google Gemini
+An AI-powered learning application focused on interactive learning, gamification and intelligent document processing.
 
-[View Repository](https://github.com/YashaangCodes/OmniQuest)
+**Stack:** Next.js · FastAPI · Google Gemini
 
-### 2. ODDITY Cyber India
+[Explore Repository →](https://github.com/YashaangCodes/OmniQuest)
 
-A cybersecurity awareness and scam-analysis project designed to help users investigate suspicious messages, phone numbers and URLs.
+</td>
+<td width="50%" valign="top">
 
-**Tech:** Python · FastAPI · Web Development
+### 🛡️ ODDITY Cyber India
 
-[View Repository](https://github.com/YashaangCodes/ODDITY-CyberIndia)
+A cybersecurity awareness and scam investigation platform for analysing suspicious messages, phone numbers and URLs.
 
-### 3. Python-Learning
+**Stack:** Python · FastAPI · JavaScript
 
-A structured collection of Python exercises, programming concepts and beginner projects documenting my learning journey.
+[Explore Repository →](https://github.com/YashaangCodes/ODDITY-CyberIndia)
 
-[View Repository](https://github.com/YashaangCodes/Python-Learning)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 4. ODIN-Project
+### 🐍 Python-Learning
 
-My web development learning journey, covering HTML, CSS and practical frontend development exercises.
+A structured collection of Python exercises, concepts and beginner projects documenting my programming journey.
 
-[View Repository](https://github.com/YashaangCodes/ODIN-Project)
+[Explore Repository →](https://github.com/YashaangCodes/Python-Learning)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 ODIN-Project
+
+A practical web development learning journey covering HTML, CSS and frontend development.
+
+[Explore Repository →](https://github.com/YashaangCodes/ODIN-Project)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YashaangCodes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YashaangCodes\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YashaangCodes&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YashaangCodes\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<div align="center">
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YashaangCodes&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YashaangCodes\&theme=tokyonight\&hide_border=true)" width="65%" /> \</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YashaangCodes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashaangCodes&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YashaangCodes&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with fellow developers, exploring ideas and discovering opportunities to collaborate.
+I'm open to connecting with developers, collaborating on interesting projects and exploring internship opportunities.
 
+<div align="center">
 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YashaangCodes)
 
----
+</div>
 
-\<p align="center">
-&#x20; \<i>"Building, breaking, learning, and building better."\</i>
-\</p>
+<div align="center">
+
+*Building. Learning. Improving. Repeating.*
+
+</div>
