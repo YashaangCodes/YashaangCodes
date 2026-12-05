@@ -121,6 +121,7 @@ I enjoy exploring how AI can be integrated into software, working across fronten
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/YashaangCodes)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashaang-adhikari/)
 
 <br />
 
